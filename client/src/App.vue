@@ -12,7 +12,7 @@ fetch('/users/').then(response => response.json())
 </script>
 
 <template>
-  <h1>List of Users</h1>
+  <h1>List of Users - Hello CIS 642</h1>
   <ul>
     <li v-for="user in users" :key="user.id">{{ user.username }}</li>
   </ul>
